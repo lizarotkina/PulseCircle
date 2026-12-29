@@ -9,7 +9,7 @@ Breathing exercise app: a circle expands and contracts in a 4–4–4 rhythm (in
 - `Canvas`, `animateFloatAsState`, `Brush.radialGradient`
 
 ## Screenshot
-![PulseCircle](screenshot.png)
+![PulseCircle](3.png)
 
 ## How to run
 1. Clone the repository
